@@ -1,0 +1,1 @@
+{"seed": 4760, "train": 0.64, "validation": 0.16, "test": 0.20, "negative_recall_target": 0.70, "primary_metric": "macro_f1", "review_band": 0.10, "domains": ["amazon","yelp"]}

@@ -1,0 +1,10 @@
+services:
+  pulse:
+    build: .
+    env_file: .env
+    ports:
+      - "127.0.0.1:8502:8502"
+    volumes:
+      - feedback-db:/app/runtime
+volumes:
+  feedback-db:
